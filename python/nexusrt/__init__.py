@@ -7,6 +7,7 @@ Python bindings live under :mod:`nexusrt`. The public surface is:
 * :mod:`nexusrt.scheduler`  — task graph + stage contracts
 * :mod:`nexusrt.pipeline`   — end-to-end LLM orchestrator
 * :mod:`nexusrt.token_opt`  — ICM layered context, KV-cache pruning
+* :mod:`nexusrt.planner`    — workload-aware stage planner
 * :mod:`nexusrt.platform`   — device detection
 * :mod:`nexusrt._abi`       — low-level C ABI (ctypes); rarely used directly
 """
@@ -23,6 +24,7 @@ from . import firmware      # noqa: F401
 from . import memory        # noqa: F401
 from . import scheduler     # noqa: F401
 from . import token_opt     # noqa: F401
+from . import planner       # noqa: F401
 from . import platform      # noqa: F401
 from . import pipeline      # noqa: F401
 from . import config        # noqa: F401
@@ -33,6 +35,7 @@ __all__ = [
     "memory",
     "scheduler",
     "token_opt",
+    "planner",
     "platform",
     "pipeline",
     "config",
